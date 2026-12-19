@@ -1,0 +1,34 @@
+<!DOCTYPE html><html lang="hi"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Membership Certificate Creation</title><link rel="stylesheet" href="style.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script></head><body>
+<header><div class="nav"><div class="brand"><img src="images/logo.png" alt="" onerror="this.style.display=&quot;none&quot;"><span data-org></span></div><nav><a class="l" href="donate.html">Donate to Become Member</a><a class="l" href="certificate.html">Membership Certificate</a></nav></div></header>
+<div class="hero"><h1>Membership Certificate Creation</h1><p>Member ki details bharein aur certificate PDF download karein.</p></div>
+<main style="max-width:1040px"><div class="card" style="max-width:720px;margin:auto">
+<form id="certForm">
+<h2 style="font-size:1.1rem">Member ki details</h2>
+<div class="row"><div><label>Member ka Naam *</label><input id="name" required></div><div><label>Age *</label><input id="age" type="number" min="1" max="120" required></div></div>
+<label>Address *</label><textarea id="addr" rows="2" required></textarea>
+<div class="row"><div><label>Mobile Number *</label><input id="mob" type="tel" pattern="[0-9]{10}" maxlength="10" placeholder="10 digit number" required></div>
+<div><label>Membership Type</label><select id="mtype"><option>1 Year Membership</option><option>Lifetime Membership</option></select></div></div>
+<h2 style="font-size:1.1rem;margin-top:22px">Certificate ki details</h2>
+<div class="row"><div><label>Membership ID <small>(khali chhodo to auto banega)</small></label><input id="mid" placeholder="GPF-2026-12345"></div>
+<div><label>Date of Issue</label><input id="idate" type="date"></div></div>
+<div class="row"><div><label>Organization ka Naam</label><input id="org"></div><div><label>Tagline</label><input id="tag"></div></div>
+<div class="row"><div><label>Signatory ka Naam</label><input id="sname" placeholder="e.g. Shri Ram Kumar"></div><div><label>Signatory ka Pad</label><input id="sdes" placeholder="Authorized Signatory"></div></div>
+<div class="row"><div><label>Logo upload <small>(optional)</small></label><input id="logoF" type="file" accept="image/*"></div><div><label>Signature upload <small>(optional)</small></label><input id="sigF" type="file" accept="image/*"></div></div>
+<br><button class="btn" type="submit">Certificate Banayein</button></form></div>
+<div id="result" style="display:none;text-align:center;margin-top:24px">
+<div class="cwrap"><div id="certificate"><div class="in">
+<img class="logo" id="cLogo" src="images/logo.png" alt="" onerror="this.style.display='none'">
+<h3 id="cOrg"></h3><div class="sub" id="cTag"></div>
+<div class="title">Certificate of Membership</div>
+<p>This is to certify that</p><div class="nm" id="cName"></div>
+<p>Age <b id="cAge"></b> years, resident of <b id="cAddr"></b></p>
+<p>Mobile: <b id="cMob"></b> &nbsp;|&nbsp; Membership Type: <b id="cType"></b></p>
+<p>is hereby accepted as a <b>Member</b> of this organization<br>in recognition of their kind support and commitment to serving humanity.</p>
+<div class="meta"><div>Membership ID: <b id="cId"></b></div><div>Date: <b id="cDate"></b></div></div>
+<div class="sign"><div>Member's Signature</div><div class="seal">OFFICIAL<br>SEAL</div><div style="text-align:center"><img id="cSig" alt="" style="height:46px;display:none;margin:0 auto 2px"><br><b id="cSName"></b><br><span id="cSDes"></span></div></div></div></div>
+<br><button class="btn" id="dlBtn">⬇ PDF Download Karein</button></div></main>
+<footer>© 2026 <span data-org></span>. All rights reserved.</footer>
+<script src="script.js"></script></body></html>
