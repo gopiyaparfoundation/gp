@@ -3,11 +3,10 @@ const CONFIG = {
   orgName: "Gopiyapar Foundation",
   tagline: "Serving Humanity With Compassion",
   qrImage: "images/qr-code.png",     // apna QR code image isi naam se images folder me daal do
-  upiNumber: "XXXXXXXXXX",           // UPI mobile number
-  upiId: "yourname@upi",             // UPI ID
-  whatsapp: "91XXXXXXXXXX",          // owner WhatsApp (91 ke saath, bina + ke)
+  upiNumber: "8874221987",           // UPI mobile number
+  upiId: "8874221987@SBI",             // UPI ID
+  whatsapp: "+91 88742 21987",          // owner WhatsApp (91 ke saath, bina + ke)
   signatory: "Authorized Signatory",
-  regLine: "Reg. No: XXXXXXXX | Address: Your City, India"
 };
 /* ======================================== */
 
